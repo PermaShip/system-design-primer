@@ -58,6 +58,23 @@ The provided [Anki flashcard decks](https://apps.ankiweb.net/) use spaced repeti
 
 Great for use while on-the-go.
 
+### Troubleshooting
+
+**Anki fails to launch on Ubuntu / Linux**
+
+If you see an `Error during startup` traceback mentioning `aqt/main.py` when launching Anki on Ubuntu (commonly Ubuntu 18.x), the version distributed through the Ubuntu Software Center or `apt` is outdated and incompatible with current Anki internals.
+
+**Fix:**
+
+1. Remove the system-packaged Anki:
+
+   ```bash
+   sudo apt-get remove anki
+   ```
+
+2. Download and install the latest official release directly from [https://apps.ankiweb.net/](https://apps.ankiweb.net/).
+3. Open Anki, then import the `.apkg` deck files from this repository.
+
 ### Coding Resource: Interactive Coding Challenges
 
 Looking for resources to help you prep for the [**Coding Interview**](https://github.com/donnemartin/interactive-coding-challenges)?
